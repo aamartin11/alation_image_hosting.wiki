@@ -1,7 +1,9 @@
 ![alt](url)
 <img width="654" height="378" alt="Screenshot 2025-12-01 at 1 33 28 PM" src="https://github.com/user-attachments/assets/81c3f97b-7602-46cf-ae19-3e5b0b72eb5c" />
 <img width="749" height="576" alt="Screenshot 2025-12-01 at 1 38 17 PM" src="https://github.com/user-attachments/assets/85eae48f-936e-47ff-9b0d-b6ba74c779cc" />
-<img width="805" height="5
+<img width="805" height
+<img width="565" height="312" alt="Update Creds" src="https://github.com/user-attachments/assets/bb65c8aa-f130-4986-bbf9-9510c9f44c9c" />
+="5
 <img width="402" height="161" alt="Screenshot 2025-12-02 at 3 52 45 PM" src="https://github.com/user-attachments/assets/ba8ee71c-b6d6-47ad-9167-4211e30851d7" />
 06" alt="Screenshot 2025-12-01 at 1 38 25 PM" src="https://github.com/user-attachments/assets/b3d9f7d7-c86c-4b37-90f4-39478c4fd8b2" />
 <img width="5
